@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: gainsboro;
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    padding: 22px 22px;
+    gap: 12px;
+}
+
+.heading>h1 {
+    color: #3b84f8;
+    font-size: 25px;
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+img {
+    margin-top: 7px;
+    height: 5vw;
+    width: 10vw;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.head {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.head>h1 {
+    color: #3b84f8;
+    font-size: 175px;
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+#reset {
+    background-color: dodgerblue;
+    color: white;
+}
+
+#inc {
+    background-color: #5a8ddd;
+    color: white;
+    
+}
+
+#decre {
+    background-color: #5a8ddd;
+    color: white;
+}
+
+
+button:hover {
+    transition: all 0.5s ease-in-out;
+    transform: translateY(-2px);
+}

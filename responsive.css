@@ -1,0 +1,52 @@
+/* Mobile */
+@media (max-width: 480px) {
+
+    .heading {
+        /* justify-content: center; */
+        padding: 15px;
+    }
+
+    .heading>h1 {
+        font-size: 18px;
+    }
+
+    img {
+        margin-top: 7px;
+        height: 15vw;
+        width: 20vw;
+    }
+
+    .head>h1 {
+        font-size: 110px;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    button {
+        padding: 7px 34px;
+        font-size: 15px;
+    }
+
+
+    
+    .btn {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 15px;
+    }
+
+    #reset{
+    padding: 17px 34px; 
+     }
+
+    #inc{
+        font-size: 30px;
+    }
+
+    #decre{
+        font-size: 30px;
+    }
+}
